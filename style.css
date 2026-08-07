@@ -1,0 +1,21 @@
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding: 0;
+}
+:root{
+    
+  --primary: #0F172A;        /* Dark navy background */
+  --accent: #06B6D4;         /* Cyan for buttons/highlights */
+  --text: #E2E8F0;           /* Light gray text (perfect on dark) */
+  --light: #1E293B;          /* Card backgrounds */
+  --white: #FFFFFF;
+  --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    font-family:var(--font-main);
+    color: var(--text);
+    line-height:1.6;
+    background-color: var(--white);
+ 
+}
