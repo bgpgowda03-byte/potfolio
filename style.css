@@ -165,14 +165,14 @@ section h2::after {
   }
 }
 .hero-section h1 {
-  animation: fadeinup 0.8s ease 0.2s both;
+  animation: fadeinup 0.8s ease 0.3s both;
 }
 .tagline {
-  animation: fadeinup 0.8s ease 0.4s both;
+  animation: fadeinup 0.8s ease 0.5s both;
 }
 
 .hero-button {
-  animation: fadeinup 0.8s ease 0.6s both;
+  animation: fadeinup 0.8s ease 0.7s both;
 }
 .contact-section{
     background-color: var(--light);
